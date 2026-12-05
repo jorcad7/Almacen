@@ -1,0 +1,23 @@
+<mat-sidenav-container class="shell">
+  <mat-sidenav #nav mode="side" opened class="shell-nav">
+    <div class="shell-brand">{{ appName }}</div>
+    <mat-nav-list>
+      <a mat-list-item *ngFor="let m of menu" [routerLink]="m.route" routerLinkActive="active-link">
+        <mat-icon matListItemIcon>{{ m.icon }}</mat-icon>
+        <span matListItemTitle>{{ m.label }}</span>
+      </a>
+    </mat-nav-list>
+  </mat-sidenav>
+
+  <mat-sidenav-content>
+    <mat-toolbar color="primary">
+      <button mat-icon-button (click)="nav.toggle()" aria-label="Menu"><mat-icon>menu</mat-icon></button>
+      <span class="spacer"></span>
+      <span class="user">{{ username }}</span>
+      <button mat-icon-button (click)="logout()" matTooltip="Cerrar sesion"><mat-icon>logout</mat-icon></button>
+    </mat-toolbar>
+    <main class="shell-content">
+      <router-outlet></router-outlet>
+    </main>
+  </mat-sidenav-content>
+</mat-sidenav-container>
