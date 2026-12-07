@@ -1,0 +1,15 @@
+primero copiar en el archivo git 
+new-sistema-base
+
+primer script copiar y pefar en la carpeta
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass 
+
+
+
+
+.\new-sistema-base.ps1 -Name Almacen -OutputPath C:\Users\Dell\Desktop\Almacen\Almacen-InstallFront
+
+git hub proyecto crud login seguridades
+
+
+https://github.com/carlos1991congacha-web/Almacen.git
